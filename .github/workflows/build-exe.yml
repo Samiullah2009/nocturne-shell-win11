@@ -26,10 +26,11 @@ jobs:
           mkdir dist
           cl /nologo /std:c++20 /O2 /MT /W4 /EHsc /DUNICODE /D_UNICODE src\main.cpp /Fe:dist\NocturneShell.exe /link /SUBSYSTEM:WINDOWS
 
-      - name: Build NocturneShell-Setup.exe (NSIS Installer)
+      - name: Install NSIS & Build NocturneShell-Setup.exe
         working-directory: windows-native
         run: |
-          makensis installer.nsi
+          choco install nsis -y --no-progress
+          & "C:\Program Files (x86)\NSIS\makensis.exe" installer.nsi
 
       - name: Upload Build Artifacts
         uses: actions/upload-artifact@v4
