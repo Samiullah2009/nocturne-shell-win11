@@ -1,0 +1,6 @@
+{
+  "name": "Nocturne 11",
+  "description": "Dark aesthetic Windows 11 desktop, taskbar, and start menu UI with zero-corruption safeguards and near-zero resource load.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
