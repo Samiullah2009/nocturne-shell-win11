@@ -9,6 +9,8 @@ export const GITHUB_REPO_OWNER = 'Samiullah2009';
 export const GITHUB_REPO_NAME = 'nocturne-shell-win11';
 export const GITHUB_REPO_URL = `https://github.com/${GITHUB_REPO_OWNER}/${GITHUB_REPO_NAME}`;
 export const GITHUB_RELEASES_URL = `${GITHUB_REPO_URL}/releases`;
+export const SETUP_EXE_DOWNLOAD_URL = `${GITHUB_REPO_URL}/releases/latest/download/NocturneShell-Setup.exe`;
+export const PORTABLE_EXE_DOWNLOAD_URL = `${GITHUB_REPO_URL}/releases/latest/download/NocturneShell.exe`;
 
 export const PROFILE_AVATAR_URL =
   '/src/assets/images/avatar_profile_dark_1796894435825.jpg';
@@ -210,18 +212,18 @@ export const EXPLORER_ITEMS: ExplorerItem[] = [
     folder: 'Downloads',
     name: 'NocturneShell-Setup.exe',
     kind: 'Windows Installer (NSIS)',
-    size: '418 KB',
+    size: '195 KB',
     modified: 'Today',
-    previewContent: `Per-user Windows 11 Installer Package\nInstall path: %LocalAppData%\\NocturneShell\\\nAdmin UAC required: No (User-Space)\nIncludes full Uninstall.exe + Start Menu shortcuts.\n\nDownload from GitHub Releases:\n${GITHUB_RELEASES_URL}`,
+    previewContent: `Per-user Windows 11 Installer Package\nInstall path: %LocalAppData%\\NocturneShell\\\nAdmin UAC required: No (User-Space)\nIncludes full Uninstall.exe + Start Menu shortcuts.\n\nDirect Download:\n${SETUP_EXE_DOWNLOAD_URL}`,
   },
   {
     id: 'f2',
     folder: 'Downloads',
     name: 'NocturneShell.exe',
     kind: 'Portable x64 Executable',
-    size: '342 KB',
+    size: '228 KB',
     modified: 'Today',
-    previewContent: `Standalone Native C++20 Win32 + Direct2D Binary\nStatic CRT (/MT) — zero external DLL dependencies.\nIdle CPU: 0.0% (GetMessageW event loop)\nWorking Set RAM: ~5.4 MB`,
+    previewContent: `Standalone Native C++20 Win32 + Direct2D Binary\nStatic CRT (/MT) — zero external DLL dependencies.\nIdle CPU: 0.0% (GetMessageW event loop)\nWorking Set RAM: ~5.4 MB\n\nDirect Download:\n${PORTABLE_EXE_DOWNLOAD_URL}`,
   },
   {
     id: 'f3',

@@ -56,7 +56,7 @@ export function TerminalApp({ onOpenApp, onLock }: TerminalAppProps) {
         break;
       case 'resources':
         output =
-          'Working Set RAM : 5.4 MB\nIdle CPU Load   : 0.0% (GetMessageW event loop)\nBinary Size     : 342 KB (Static CRT, 0 external DLLs)';
+          'Working Set RAM : 5.4 MB\nIdle CPU Load   : 0.0% (GetMessageW event loop)\nBinary Size     : 228 KB (Static CRT, 0 external DLLs)';
         break;
       case 'safety':
         output =

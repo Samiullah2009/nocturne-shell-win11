@@ -11,6 +11,8 @@ import {
   ACCENT_THEMES,
   GITHUB_RELEASES_URL,
   GITHUB_REPO_URL,
+  PORTABLE_EXE_DOWNLOAD_URL,
+  SETUP_EXE_DOWNLOAD_URL,
   WALLPAPERS,
 } from '../../data/shellData';
 import { AccentKey, ShellPreferences } from '../../types/shell';
@@ -332,7 +334,7 @@ export function NocturneStudioApp({
                       <td className="py-2.5 px-4 font-sans font-medium text-white">
                         Nocturne Shell (Native C++20 Win32)
                       </td>
-                      <td className="py-2.5 px-4 text-right text-slate-200">342 KB</td>
+                      <td className="py-2.5 px-4 text-right text-slate-200">228 KB</td>
                       <td className="py-2.5 px-4 text-right text-slate-200">5.4 MB</td>
                       <td className="py-2.5 px-4 text-right text-slate-200">0.0%</td>
                     </tr>
@@ -373,24 +375,41 @@ export function NocturneStudioApp({
                   Compiled automatically via GitHub Actions on windows-latest from the native source included in this workspace.
                 </p>
               </div>
-              <div className="flex items-center gap-2 shrink-0">
+              <div className="flex flex-wrap items-center gap-2 shrink-0">
                 <a
-                  href={GITHUB_RELEASES_URL}
+                  href={SETUP_EXE_DOWNLOAD_URL}
                   target="_blank"
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold text-[#090B0F] transition-opacity hover:opacity-90 whitespace-nowrap"
                   style={{ backgroundColor: accentHex }}
                 >
                   <Download className="w-3.5 h-3.5" />
-                  <span>Open .exe Releases</span>
+                  <span>Download Setup.exe (195 KB)</span>
+                </a>
+                <a
+                  href={PORTABLE_EXE_DOWNLOAD_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.11] border border-white/[0.09] text-xs text-slate-200 transition-colors whitespace-nowrap"
+                >
+                  <span>Portable .exe (228 KB)</span>
+                </a>
+                <a
+                  href={GITHUB_RELEASES_URL}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.09] border border-white/[0.08] text-xs text-slate-300 transition-colors whitespace-nowrap"
+                >
+                  <span>Releases</span>
+                  <ExternalLink className="w-3.5 h-3.5" />
                 </a>
                 <a
                   href={GITHUB_REPO_URL}
                   target="_blank"
                   rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.11] border border-white/[0.09] text-xs text-slate-200 transition-colors whitespace-nowrap"
+                  className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/[0.04] hover:bg-white/[0.09] border border-white/[0.08] text-xs text-slate-300 transition-colors whitespace-nowrap"
                 >
-                  <span>Source Repo</span>
+                  <span>GitHub</span>
                   <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>
